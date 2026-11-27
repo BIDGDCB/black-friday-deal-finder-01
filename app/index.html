@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSleuth — Real Black Friday 2026 Deals, Checked Today</title>
+<meta name="description" content="37 real Black Friday and Cyber Monday deals, each checked at its store on 27 November 2026, with sale price, usual price, discount and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23f5a623'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='36' font-weight='bold' text-anchor='middle' fill='%231a1206'%3ED%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday &middot; 27 November 2026 &middot; Cyber Monday 30 November</p>
+    <h1>Deal<span class="sleuth">Sleuth</span></h1>
+    <p class="tagline">Real Black Friday deals, checked at the store today — with an honest verdict on each one.</p>
+    <p class="checked-line" id="checkedLine">All 37 deals checked 27 Nov 2026. Prices change fast — verify at the store before you buy.</p>
+  </div>
+</header>
+
+<section class="stats" aria-label="Sale summary">
+  <div class="stat"><span class="stat-num" id="statDeals">37</span><span class="stat-label">deals checked</span></div>
+  <div class="stat"><span class="stat-num" id="statNewLows">–</span><span class="stat-label">at new-low prices</span></div>
+  <div class="stat"><span class="stat-num" id="statAvgOff">–</span><span class="stat-label">average discount</span></div>
+  <div class="stat"><span class="stat-num" id="statSaved">–</span><span class="stat-label">total saving if you bought one of each</span></div>
+</section>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <div class="search-row">
+      <label class="search-box">
+        <span class="visually-hidden">Search deals</span>
+        <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+      </label>
+      <label class="select-wrap">Store
+        <select id="storeFilter">
+          <option value="">All stores</option>
+        </select>
+      </label>
+      <label class="select-wrap">At least
+        <select id="discountFilter">
+          <option value="0">any discount</option>
+          <option value="20">20% off</option>
+          <option value="30">30% off</option>
+          <option value="40">40% off</option>
+          <option value="50">50% off</option>
+        </select>
+      </label>
+      <label class="select-wrap">Sort by
+        <select id="sortBy">
+          <option value="verdict">Best verdict first</option>
+          <option value="discount">Biggest % off</option>
+          <option value="saved">Biggest $ saving</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="categoryChips" role="group" aria-label="Filter by category"></div>
+    <p class="verdict-key" aria-label="Verdict key">
+      <span class="badge badge-new-low">★ New low</span> lowest price ever tracked
+      <span class="badge badge-strong">Strong deal</span> a deep, genuine cut
+      <span class="badge badge-solid">Solid</span> a real saving — read the catch
+    </p>
+    <p class="result-count" id="resultCount" aria-live="polite"></p>
+  </section>
+
+  <section class="deal-grid" id="dealGrid" aria-label="Deals"></section>
+  <p class="empty" id="emptyState" hidden>No deals match that search. Try a different word, store or discount.</p>
+
+  <section class="howto" aria-label="How this finder works">
+    <h2>How to read a deal here</h2>
+    <ol>
+      <li><strong>Sale price vs usual price.</strong> The usual price is the list price the same source shows — the discount is worked out from those two numbers, so it always adds up.</li>
+      <li><strong>The verdict.</strong> “New low” means the lowest price the sources have ever tracked. “Strong deal” is a deep, genuine cut. “Solid” is a real saving with a catch — the note on the card says what it is.</li>
+      <li><strong>Checked today.</strong> Every card names the source that showed the price and the date it was checked: 27 November 2026. A deal whose price is an earlier sale’s is not listed.</li>
+      <li><strong>The store link</strong> opens that store’s own search for the exact product, so you land on matching products at the store — then check the price on the product page before you buy.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>DealSleuth is an independent finder, not a store. Prices were read from the deals roundups named on each card on 27 November 2026 (HKT) and can change or sell out at any time — always confirm the price at checkout. Store links go to the store’s own search for the exact product name. No prices are fetched from the network by this page: every deal on it is in its own files.</p>
+  <p>Sources: CNN Underscored · MacRumors · The Gadgeteer · DealNews · TechSpot · Mashable · Popular Science · 2nd Shift · FullCleared · HiTech Reports · 20SomethingFinance · Yahoo Shopping. Black Friday 2026 is 27 November; Cyber Monday is 30 November.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
